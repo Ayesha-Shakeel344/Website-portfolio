@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project 2</title>
+<link rel="stylesheet" href="../../../css/styles.css">
+</head>
+<body class="project2">
+
+<header class="top-nav">
+  <nav>
+    <a href="../../../index.html">About</a>
+    <a href="../../../index.html#projects">Projects</a>
+    <a href="../../../contact.html">Contact</a>
+  </nav>
+</header>
+
+
+
+<div class="container">
+  <div class="section project-case">
+    <h2>Case Study: Stochastic Analysis of MCB Bank (GBM)</h2>
+    <p class="project-sub">Researcher: <strong>Ayesha Shakeel</strong></p>
+
+    <div class="case-grid">
+      <div class="case-image">
+        <picture>
+          <source srcset="../../../assets/project2.jpeg" type="image/jpeg">
+          <img src="../../../assets/project2.jpeg" alt="Project 2 Image">
+        </picture>
+      </div>
+      <div class="case-content">
+        <h3>Research Overview</h3>
+        <p>Applied Geometric Brownian Motion (GBM) to two years of MCB Bank historical prices to produce probabilistic two-year price projections and quantify market uncertainty.</p>
+
+        <h3>Key Parameters</h3>
+        <ul class="case-list">
+          <li><strong>Annual drift (μ):</strong> 0.431 (Itô-corrected)</li>
+          <li><strong>Annual volatility (σ):</strong> 0.294</li>
+          <li><strong>Initial price (S0):</strong> Rs 359.70</li>
+        </ul>
+
+        <h3>Methodology</h3>
+        <p>Calibrated the GBM process on historical returns, then ran a Monte Carlo simulation (400+ independent stochastic paths) governed by</p>
+        <p style="font-style:italic">dS(t) = μ S(t) dt + σ S(t) dW(t)</p>
+
+        <h3>Findings</h3>
+        <ul class="case-list">
+          <li>2-year average predicted price: Rs 865.22</li>
+          <li>95% CI: Rs 317.30 — Rs 2,218.45</li>
+          <li>Conclusion: High drift suggests growth potential, but volatility creates a wide outcome range requiring risk-adjusted strategies.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

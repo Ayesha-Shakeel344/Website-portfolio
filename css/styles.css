@@ -1,0 +1,198 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+:root{
+  --skin-brown: #C9A782;
+  --content-dark: #0b0b0b;
+}
+
+body{
+  background: url("../assets/bg.png") repeat;
+  background-size: 500px;
+  animation: bgMove 60s linear infinite;
+  min-height:100vh;
+  color:#222;
+}
+
+@keyframes bgMove{
+  from{background-position:0 0;}
+  to{background-position:1000px 1000px;}
+}
+
+/* TOP NAV (replaces right-side sidebar) */
+.top-nav{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:var(--skin-brown);
+  padding:12px 20px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.06);
+  z-index:999;
+}
+.top-nav nav{display:flex;gap:18px;align-items:center}
+.top-nav a{
+  text-decoration:none;
+  color:#000;
+  background:transparent;
+  padding:8px 12px;
+  border-radius:8px;
+  font-weight:700;
+}
+.top-nav a:hover{background:rgba(0,0,0,0.06)}
+
+/* MAIN */
+.container{
+  max-width:1000px;
+  margin:auto;
+  padding:100px 20px;
+}
+
+/* NAME BOX */
+.name-box{
+  text-align:center;
+  background:var(--skin-brown);
+  padding:18px 40px;
+  border-radius:40px;
+  font-size:26px;
+  margin-bottom:50px;
+  color:#000; /* visible black title text */
+  font-weight:700;
+}
+
+/* SECTIONS */
+.section{
+  background:#ffffffee;
+  padding:30px;
+  border-radius:20px;
+  margin-bottom:40px;
+  color:var(--content-dark);
+  text-align:center; /* center section headings */
+}
+
+/* Section title styling: apply skin-brown title box to each section heading */
+.section h2{
+  display:inline-block;
+  background:var(--skin-brown);
+  color:#000;
+  padding:10px 16px;
+  border-radius:12px;
+  font-weight:700;
+  margin:0 0 16px 0;
+}
+
+/* ABOUT */
+.about img{
+  width:150px;
+  border-radius:50%;
+  display:block;
+  margin:20px auto;
+}
+
+.about p{
+  text-align:center;
+  line-height:1.6;
+}
+
+/* SKILLS */
+.skills ul{
+  margin-top:15px;
+  padding-left:20px;
+}
+
+/* Professional skills list */
+.skills-list{
+  list-style:disc outside; /* show bullet points */
+  padding-left:28px; /* standard left padding for bullets */
+  max-width:900px;
+  margin:15px auto 0;
+  text-align:left;
+}
+.skills-list li{
+  margin-bottom:12px;
+  line-height:1.6;
+  color:#222;
+}
+.skills-list strong{
+  display:block;
+  font-size:18px;
+  color:#0f4f48;
+  margin-bottom:6px;
+}
+.skills-list em{
+  display:block;
+  margin-top:8px;
+  color:#6b6b6b;
+  font-weight:600;
+}
+
+/* PROJECT LINKS */
+.project-link{
+  display:block;
+  margin-top:15px;
+  font-size:18px;
+  color:#1f6f64;
+  text-decoration:none;
+}
+
+/* Project case study layout */
+.project-case h2{font-size:22px; text-align:center; color:#0f4f48; margin-bottom:6px}
+.project-sub{text-align:center; color:#444; margin-bottom:18px}
+.case-grid{display:grid; grid-template-columns:45% 55%; gap:24px; align-items:start; align-content:start}
+.case-image{display:flex;align-items:center;justify-content:center}
+.case-image img{width:100%; height:auto; max-height:620px; object-fit:cover; border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,0.08)}
+.case-content h3{color:#0f4f48; margin-top:6px}
+.case-list{margin:8px 0 18px 18px}
+.case-list li{margin-bottom:8px}
+
+@media(max-width:900px){
+  .case-grid{grid-template-columns:1fr}
+  .case-image{order:-1}
+  .case-image img{max-height:none; object-fit:contain}
+}
+
+/* Larger image for Project 2 page */
+body.project2 .case-image img{max-height:1000px}
+
+/* CONTACT FORM */
+.contact-form{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  margin-top:15px;
+  max-width:700px;
+  margin-left:auto;
+  margin-right:auto;
+}
+.contact-form label{font-weight:600;}
+.contact-form input,
+.contact-form textarea{
+  padding:10px;
+  border:1px solid #d0d0d0;
+  border-radius:8px;
+  font-size:16px;
+}
+.contact-form button{
+  background:#1f6f64;
+  color:#fff;
+  border:none;
+  padding:12px 18px;
+  border-radius:10px;
+  font-size:16px;
+  cursor:pointer;
+}
+.contact-form button:hover{opacity:0.92;}
+
+/* MOBILE */
+@media(max-width:768px){
+  .name-box{font-size:22px;}
+  .top-nav{padding:10px 12px}
+  .top-nav nav{gap:10px}
+}

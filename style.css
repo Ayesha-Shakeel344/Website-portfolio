@@ -1,0 +1,99 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body{
+  background: url("../assets/bg.png") repeat;
+  background-size: 500px;
+  animation: bgMove 60s linear infinite;
+  min-height:100vh;
+  color:#222;
+}
+
+@keyframes bgMove{
+  from{background-position:0 0;}
+  to{background-position:1000px 1000px;}
+}
+
+/* SIDE NAV */
+.side-nav{
+  position:fixed;
+  right:15px;
+  top:50%;
+  transform:translateY(-50%);
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  z-index:999;
+}
+
+.side-nav a{
+  text-decoration:none;
+  background:#034a56;
+  padding:10px 16px;
+  border-radius:30px;
+  font-size:14px;
+  color:#333;
+}
+
+/* MAIN */
+.container{
+  max-width:1000px;
+  margin:auto;
+  padding:60px 20px;
+}
+
+/* NAME BOX */
+.name-box{
+  text-align:center;
+  background:#034a56;
+  padding:18px 40px;
+  border-radius:40px;
+  font-size:26px;
+  margin-bottom:50px;
+}
+
+/* SECTIONS */
+.section{
+  background:#034a56;
+  padding:30px;
+  border-radius:20px;
+  margin-bottom:40px;
+}
+
+/* ABOUT */
+.about img{
+  width:150px;
+  border-radius:50%;
+  display:block;
+  margin:20px auto;
+}
+
+.about p{
+  text-align:center;
+  line-height:1.6;
+}
+
+/* SKILLS */
+.skills ul{
+  margin-top:15px;
+  padding-left:20px;
+}
+
+/* PROJECT LINKS */
+.project-link{
+  display:block;
+  margin-top:15px;
+  font-size:18px;
+  color:#1f6f64;
+  text-decoration:none;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .name-box{font-size:22px;}
+  .side-nav{right:5px;}
+}
